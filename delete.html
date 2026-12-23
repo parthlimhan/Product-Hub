@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Product</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-page="delete">
+
+    <nav id="navbar"></nav>
+
+    <main class="container">
+        <h1>Delete Product</h1>
+
+        <form id="deleteForm" class="panel">
+            <label for="productId">Product ID</label>
+            <input type="number" id="productId" min="1" step="1" required>
+
+            <button type="submit" class="danger">Delete Product</button>
+        </form>
+
+        <p id="message" role="status"></p>
+    </main>
+
+</body>
+</html>
